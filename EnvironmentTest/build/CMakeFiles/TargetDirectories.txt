@@ -1,0 +1,3 @@
+C:/Users/PC/source/repos/dimaskksk19-dev/fuzzy-sniffle/EnvironmentTest/build/CMakeFiles/EnvironmentTest.dir
+C:/Users/PC/source/repos/dimaskksk19-dev/fuzzy-sniffle/EnvironmentTest/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/PC/source/repos/dimaskksk19-dev/fuzzy-sniffle/EnvironmentTest/build/CMakeFiles/ZERO_CHECK.dir
